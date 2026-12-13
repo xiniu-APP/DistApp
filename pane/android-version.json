@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612131355", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612131355.apk", "notes": "终端里浅色底上的字改成深色：电脑终端是白底时，Codex 你发的那几句在手机上不再是白底白字、看不清"}
+{"version": "1.0", "build": "202612131414", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612131414.apk", "notes": "设置里加了“诊断”：默认关，打开后记下连上的电脑和窗格里带底色的字画成什么颜色（最多 200 条），可以一键复制出来"}
