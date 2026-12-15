@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612152149", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612152149.apk"}
+{"version": "1.0", "build": "202612160126", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612160126.apk", "notes": "安卓：电脑画面不动时一直“正在读取画面”的问题修好了（解码器刚建好时第一张多等一会儿）\nLinux、Windows 助手：直连的 UDP 口可以固定在一段里（PANE_DIRECT_PORTS），在虚拟机里还能报外面的公网地址（PANE_DIRECT_PUBLIC），云服务器上手机用流量也能直连"}
