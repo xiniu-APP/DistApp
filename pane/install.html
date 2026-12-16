@@ -145,8 +145,10 @@
 alternate_screen = "never"</code></pre>
     <p class="muted">改完退出 Codex 再打开，用 <code>codex resume --last</code> 能接着原来的对话。Mac 的 iTerm2 里不用改。</p>
 
-    <h3>普通窗口（浏览器等）</h3>
-    <p>Mac、Windows 上的普通窗口手机上能看、能点；Linux 没有（服务器没有桌面）。</p>
+    <h3>看桌面、普通窗口（浏览器等）</h3>
+    <p>Mac、Windows 上整块桌面和单个窗口手机上都能看、能点、能打字；Linux 有图形界面（X）的能看整块桌面，服务器没有桌面就只有终端。</p>
+    <p class="muted">画面能直连就直连：手机和电脑借 WireGuard 那条连接互相打个招呼，打通了画面直接走，更快更顺；
+       打不通（比如学校、公司的网）就照旧走 WireGuard，不用另外设置什么。</p>
 
     <h3>开关（手机上打开、关闭电脑上的程序）</h3>
     <p>Mac、Windows 有，Linux 没有。在手机的开关页里自己挑几个程序：Mac 上是「应用程序」里的 App（一开始先放好了 iTerm2）；
@@ -195,7 +197,7 @@ alternate_screen = "never"</code></pre>
 
   <div class="card" id="windows">
     <div class="plat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3.5 5.5l7-1v7h-7zM12.5 4.3l8-1.3v8.5h-8zM3.5 12.5h7v7l-7-1zM12.5 12.5h8V21l-8-1.3z"/></svg>Windows 助手</div>
-    <div class="plat-ver">版本 1.0 (202612160844) · 大小 75.1 MB · Windows 10 / 11（64 位）</div>
+    <div class="plat-ver">版本 1.0 (202612160911) · 大小 75.1 MB · Windows 10 / 11（64 位）</div>
     <a class="btn" href="https://github.com/xiniu-APP/DistApp/releases/download/pane-windows-latest/PaneWin.exe">下载 PaneWin.exe</a>
     <ol>
       <li>双击运行。exe 没有签名，第一次可能提示「Windows 已保护你的电脑」，点<b>更多信息 → 仍要运行</b></li>
@@ -211,6 +213,11 @@ alternate_screen = "never"</code></pre>
       <li>点首页顶上那一行 → <b>添加或管理电脑</b>，在「WireGuard 里的 Pane 助手」里点这台；没扫到就手动填它的 WireGuard 地址</li>
       <li>托盘会弹「允许」，点允许；人不在电脑前就在手机上输配对口令</li>
     </ol>
+    <h3>锁屏时也能看（可选）</h3>
+    <p>平时电脑一锁屏，手机上就看不到画面了。托盘菜单里点<b>打开“锁屏时也能看”</b>，弹一次管理员确认点“是”，
+       之后锁屏、登录界面手机上也能看、能点，点一下出密码框，输密码就能解锁。它会装一个系统服务，跟着助手一起自动更新；不想要了在同一个菜单里关掉。</p>
+    <p class="muted">用远程桌面连过这台电脑再断开，打开了“锁屏时也能看”的话，会话会自动接回屏幕并锁上，手机上输密码进去；
+       没打开的话手机上会提示“看不到这台电脑的屏幕”，要到电脑前登录一下。电脑重启后还没人登录时连不上，要先登录一次。</p>
     <p class="muted">用 Codex 的话，先照上面“先看这里”改一下它的设置。有新版时托盘菜单里会出现“更新到新版”。</p>
   </div>
 
@@ -237,7 +244,7 @@ alternate_screen = "never"</code></pre>
   </div>
 
   <p class="foot">
-    更新于 2026-12-16 08:48<br>
+    更新于 2026-12-16 09:15<br>
     安装包托管在 GitHub Releases
   </p>
 
