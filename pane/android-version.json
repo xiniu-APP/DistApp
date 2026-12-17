@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612171320", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612171320.apk", "notes": "终端画面、滚轮和图片优先直连，连不上自动走 WG。改善全屏滚动，图片按需读取。设置里打开「画面信息」后，终端也能看帧率、连接方式和延迟。手机和助手都要升级到这一版。"}
+{"version": "1.0", "build": "202612171349", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612171349.apk", "notes": "修复终端里已显示的图片一滑动就重新转圈。先显示轻量预览，点开放大再取原图，超时可单独重试。手机和助手请一起更新。"}
