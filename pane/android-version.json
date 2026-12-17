@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612171236", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612171236.apk", "notes": "Codex 的图片逐张显示在原来的标题下。手指从图上也能上下翻窗格，点图放大。"}
+{"version": "1.0", "build": "202612171320", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612171320.apk", "notes": "终端画面、滚轮和图片优先直连，连不上自动走 WG。改善全屏滚动，图片按需读取。设置里打开「画面信息」后，终端也能看帧率、连接方式和延迟。手机和助手都要升级到这一版。"}
