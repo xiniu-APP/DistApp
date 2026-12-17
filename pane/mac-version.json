@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612171209", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612171209.dmg", "notes": "在终端里直接看 Codex 生成的图片，左右滑动切换，点开放大。无法自动匹配时，点「图片目录」查看。"}
+{"version": "1.0", "build": "202612171235", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612171235.dmg", "notes": "Codex 的图片逐张显示在原来的标题下。手指从图上也能上下翻窗格，点图放大。"}
