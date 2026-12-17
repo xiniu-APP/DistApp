@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612172234", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612172234.dmg", "notes": "模拟鼠标支持按住左键拖动文件、窗口和选择文字，松手即可放下。拖鼠标下半部仍然只移动指针。\n使用拖放前，请同时更新手机和电脑上的 Pane。"}
+{"version": "1.0", "build": "202612180005", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612180005.dmg", "notes": "首页点“＋”添加“电源”，远程锁屏、睡眠、重启和关机，每次都需要确认。\n支持通过同一局域网的在线助手尝试网络唤醒。未配置的操作会置灰，请同时更新手机和电脑上的 Pane。"}
