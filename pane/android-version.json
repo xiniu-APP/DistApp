@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612171349", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612171349.apk", "notes": "修复终端里已显示的图片一滑动就重新转圈。先显示轻量预览，点开放大再取原图，超时可单独重试。手机和助手请一起更新。"}
+{"version": "1.0", "build": "202612171432", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612171432.apk", "notes": "短暂切到其他应用再回来，优先复用原连接。Wi-Fi 和流量切换时自动重新探测，直连按稳定性和延迟选路。画面信息里能看打洞方式、失败原因和重试时间。手机和助手请一起更新。"}
