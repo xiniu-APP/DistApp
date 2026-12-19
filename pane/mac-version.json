@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191404", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612191404.dmg", "notes": "大帧 UDP 分片改为平滑分批发送，减少 5G 连片丢包且不阻塞确认与保活\n优化视频送达字节统计，偶发丢确认后码率回升更准确"}
+{"version": "1.0", "build": "202612191410", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612191410.dmg", "notes": "大帧与大量补片的 UDP 分片改为平滑分批发送（补片优先），减少 5G 连片丢包且不阻塞确认与保活\n优化视频送达字节统计，偶发丢确认后码率回升更准确"}
