@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191224", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191224.apk", "notes": "安卓画面放大、拖动改用 SurfaceView 硬件矩阵变换，消除放大后重排导致的卡顿与延迟\n三端助手收紧高画质档无条件升码上限，减少 5G 下大帧冲高导致的轻微卡顿"}
+{"version": "1.0", "build": "202612191240", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191240.apk", "notes": "诊断日志新增视频/桌面全链路统计（收帧、排队、硬解耗时、最大帧间隔、补片、缩放），用于定位真机卡顿原因"}
