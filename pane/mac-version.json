@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191140", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612191140.dmg", "notes": "修复 iPhone 硬件直出立即显示标记、解码积压保护与清空后严格等待关键帧\n取消 10 ms 硬分界，直连补片宽限/重试和助手降码改为按实时往返与抖动连续自适应\n修复助手严重拥堵误判空闲、静止画面请求关键帧合并补发与节流防风暴"}
+{"version": "1.0", "build": "202612191225", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612191225.dmg", "notes": "安卓画面放大、拖动改用 SurfaceView 硬件矩阵变换，消除放大后重排导致的卡顿与延迟\n三端助手收紧高画质档无条件升码上限，减少 5G 下大帧冲高导致的轻微卡顿"}
