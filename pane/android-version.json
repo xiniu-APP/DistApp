@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191240", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191240.apk", "notes": "诊断日志新增视频/桌面全链路统计（收帧、排队、硬解耗时、最大帧间隔、补片、缩放），用于定位真机卡顿原因"}
+{"version": "1.0", "build": "202612191300", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191300.apk", "notes": "安卓桌面与窗口解码改为异步回调模式，不再因等首帧阻塞 1 秒，并新增解码滞后帧数与真实解码耗时诊断记录"}
