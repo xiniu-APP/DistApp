@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191410", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612191410.dmg", "notes": "大帧与大量补片的 UDP 分片改为平滑分批发送（补片优先），减少 5G 连片丢包且不阻塞确认与保活\n优化视频送达字节统计，偶发丢确认后码率回升更准确"}
+{"version": "1.0", "build": "202612192342", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612192342.dmg", "notes": "Mac 上的 iTerm2 窗格默认显示电脑上的实际画面，截图、图片和动态内容都随窗格显示。\n点一下画面可切换「文字」和「原画」。调整字号会切到文字排版，复制和翻历史仍可用。\n原画沿用桌面的 H.264 直连、丢包重传和硬件解码。请同时更新手机和 Mac 助手。"}
