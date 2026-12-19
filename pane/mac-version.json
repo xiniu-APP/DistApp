@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612190955", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612190955.dmg", "notes": "iPhone 和安卓画面改用硬件直出，看桌面更跟手、更省电\n优化安卓直连网络缓冲、加解密和低延迟 Wi-Fi 锁，减少画面顿挫\n直连缺片重试按网络往返自适应，过滤单次 Wi-Fi 抖动误降码率"}
+{"version": "1.0", "build": "202612191041", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612191041.dmg", "notes": "直连按实测最小往返（minRTT < 10 ms / ≥ 10 ms）自动切换低延迟与抗抖动策略，减少 5G 下误补片与卡顿\n画面信息新增实时策略、乱序宽限与重试间隔展示"}
