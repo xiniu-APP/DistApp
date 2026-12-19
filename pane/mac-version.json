@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191225", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612191225.dmg", "notes": "安卓画面放大、拖动改用 SurfaceView 硬件矩阵变换，消除放大后重排导致的卡顿与延迟\n三端助手收紧高画质档无条件升码上限，减少 5G 下大帧冲高导致的轻微卡顿"}
+{"version": "1.0", "build": "202612191323", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612191323.dmg", "notes": "修复偶发导致 iTerm2 卡死、打开手机 Pane 才恢复的事务泄漏问题"}
