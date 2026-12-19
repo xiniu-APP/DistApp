@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191133", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612191133.dmg", "notes": "修复 iPhone 硬件直出立即显示标记、解码积压保护与清空后严格等待关键帧\n取消 10 ms 硬分界，直连补片宽限/重试和助手降码改为按实时往返与抖动连续自适应\n修复助手严重拥堵时误判画面空闲的问题，画面信息改为直接显示实际宽限、重试与抖动"}
+{"version": "1.0", "build": "202612191140", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612191140.dmg", "notes": "修复 iPhone 硬件直出立即显示标记、解码积压保护与清空后严格等待关键帧\n取消 10 ms 硬分界，直连补片宽限/重试和助手降码改为按实时往返与抖动连续自适应\n修复助手严重拥堵误判空闲、静止画面请求关键帧合并补发与节流防风暴"}
