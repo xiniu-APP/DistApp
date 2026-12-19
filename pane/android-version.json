@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191123", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191123.apk", "notes": "修复 iPhone 硬件直出立即显示标记与解码积压保护，以及助手冷却期状态计数问题\n取消 10 ms 硬分界，直连补片宽限/重试和助手降码改为按实时往返与抖动连续自适应\n画面信息改为直接显示实际生效的宽限、重试与抖动"}
+{"version": "1.0", "build": "202612191202", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191202.apk", "notes": "修复安卓硬解直出被 Compose 图层缓存拖慢 1～2 秒、画面与电脑不同步的问题（改用 SurfaceView 独立硬件图层直出）"}
