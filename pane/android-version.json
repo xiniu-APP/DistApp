@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191402", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191402.apk", "notes": "5G 偶发网络尖峰后补片重试间隔加快回落，不再长时间卡在 300 ms"}
+{"version": "1.0", "build": "202612192342", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612192342.apk", "notes": "Mac 上的 iTerm2 窗格默认显示电脑上的实际画面，截图、图片和动态内容都随窗格显示。\n点一下画面可切换「文字」和「原画」。调整字号会切到文字排版，复制和翻历史仍可用。\n原画沿用桌面的 H.264 直连、丢包重传和硬件解码。请同时更新手机和 Mac 助手。"}
