@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191300", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191300.apk", "notes": "安卓桌面与窗口解码改为异步回调模式，不再因等首帧阻塞 1 秒，并新增解码滞后帧数与真实解码耗时诊断记录"}
+{"version": "1.0", "build": "202612191321", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191321.apk", "notes": "安卓优先选用通用低延迟硬件解码器并按芯片自动启用厂商低延迟参数，新增喂入间隔与出距喂诊断统计"}
