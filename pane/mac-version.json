@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612180150", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612180150.dmg", "notes": "配合手机端的自动查找功能同步发布，电脑端无需重新配对。"}
+{"version": "1.0", "build": "202612190955", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612190955.dmg", "notes": "iPhone 和安卓画面改用硬件直出，看桌面更跟手、更省电\n优化安卓直连网络缓冲、加解密和低延迟 Wi-Fi 锁，减少画面顿挫\n直连缺片重试按网络往返自适应，过滤单次 Wi-Fi 抖动误降码率"}
