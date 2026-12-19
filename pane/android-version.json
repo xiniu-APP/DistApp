@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191321", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191321.apk", "notes": "安卓优先选用通用低延迟硬件解码器并按芯片自动启用厂商低延迟参数，新增喂入间隔与出距喂诊断统计"}
+{"version": "1.0", "build": "202612191402", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191402.apk", "notes": "5G 偶发网络尖峰后补片重试间隔加快回落，不再长时间卡在 300 ms"}
