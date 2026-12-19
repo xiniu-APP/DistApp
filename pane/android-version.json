@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612191202", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191202.apk", "notes": "修复安卓硬解直出被 Compose 图层缓存拖慢 1～2 秒、画面与电脑不同步的问题（改用 SurfaceView 独立硬件图层直出）"}
+{"version": "1.0", "build": "202612191224", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612191224.apk", "notes": "安卓画面放大、拖动改用 SurfaceView 硬件矩阵变换，消除放大后重排导致的卡顿与延迟\n三端助手收紧高画质档无条件升码上限，减少 5G 下大帧冲高导致的轻微卡顿"}
