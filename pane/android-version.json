@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612200022", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612200022.apk", "notes": "首页的终端窗格标题后显示当前文件夹名，切换目录后自动更新。\n轻点终端画面，标题下方会显示电脑名、前台程序和工作目录。点路径复制，长按打开「探索」。\n支持 Mac、Linux 和 Windows 的 WSL 窗格。"}
+{"version": "1.0", "build": "202612211347", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612211347.apk", "notes": "终端文字和历史跟随电脑窗格配色。浅色 iTerm2 里的 Codex 提问框和代码现在也显示在浅底上。\nLinux 和 Windows 支持读取 tmux 窗格设置的颜色。"}
