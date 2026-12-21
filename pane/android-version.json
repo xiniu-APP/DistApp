@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612211347", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612211347.apk", "notes": "终端文字和历史跟随电脑窗格配色。浅色 iTerm2 里的 Codex 提问框和代码现在也显示在浅底上。\nLinux 和 Windows 支持读取 tmux 窗格设置的颜色。"}
+{"version": "1.0", "build": "202612211405", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612211405.apk", "notes": "设置里新增「终端主题」，深色和浅色只影响终端，不改变其他页面。\n改善 Codex 偶尔需要按两次发送的问题，等电脑确认写完文字和回车后再清空输入框。"}
