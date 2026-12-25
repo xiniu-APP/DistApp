@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612251531", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612251531.apk", "notes": "修复 Mac 助手调用自建 HTTP 翻译接口被 ATS 拦截导致拉取模型失败的问题\n重做翻译设置页 UI：顶部合并为“我说 ⇄ 目标”双向语言卡片，接口字段补齐小标签与紧凑反馈条"}
+{"version": "1.0", "build": "202612251558", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612251558.apk"}
