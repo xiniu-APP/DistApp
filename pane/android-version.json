@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612251308", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612251308.apk", "notes": "终端右下角新增“译”：在电脑端创建上下联动的实时双向翻译窗格，点一下在原窗格与翻译窗格间秒切\n“功能”新增“翻译”：在电脑助手上保存 OpenAI 兼容翻译接口、语言方向与术语对照，支持拉取模型与连通性测试\n联动翻译保留原终端颜色粗体并自动补齐中文双宽表格边框，首页列表在原窗格正下方联动展示“译”标签窗格"}
+{"version": "1.0", "build": "202612251531", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612251531.apk", "notes": "修复 Mac 助手调用自建 HTTP 翻译接口被 ATS 拦截导致拉取模型失败的问题\n重做翻译设置页 UI：顶部合并为“我说 ⇄ 目标”双向语言卡片，接口字段补齐小标签与紧凑反馈条"}
