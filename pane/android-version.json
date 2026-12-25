@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612211457", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612211457.apk", "notes": "终端内容和历史始终跟随电脑配色。设置里的「终端主题」只改变输入框、组合键、顶栏等操作界面，不再切换文字和原画模式。"}
+{"version": "1.0", "build": "202612251117", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612251117.apk", "notes": "终端里的表格保持字号不变、不折行，按列对齐显示，超出手机宽度时整块可左右滑动\n分屏小窗格里被硬折成多行的框线表格自动拼回完整表格显示"}
