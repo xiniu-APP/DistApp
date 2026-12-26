@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612261153", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612261153.dmg", "notes": "只从开启翻译那一刻起翻译新提问与新回复，开启前已有的历史问答和屏幕旧内容保持原文不翻\n每个翻译窗格使用独立内存缓存：单独关翻译窗格不影响原窗格；关掉原窗格时翻译窗格同步自动关闭并彻底清除缓存\n在翻译窗格里你发的话保留原语言，每个翻译窗格历史封顶 2000 行"}
+{"version": "1.0", "build": "202612261321", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612261321.dmg"}
