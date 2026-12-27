@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612261321", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612261321.dmg"}
+{"version": "1.0", "build": "202612271219", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612271219.dmg", "notes": "Mac 助手新增窗格刷新诊断，记录首屏耗时、订阅中断和 iTerm2 桥退出原因。诊断日志不含终端正文。"}
