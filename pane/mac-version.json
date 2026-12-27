@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612271219", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612271219.dmg", "notes": "Mac 助手新增窗格刷新诊断，记录首屏耗时、订阅中断和 iTerm2 桥退出原因。诊断日志不含终端正文。"}
+{"version": "1.0", "build": "202612271549", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612271549.dmg", "notes": "窗格列表目录名移到 AI 平台标签后面，整行宽度留给标题\n窗格行去掉 iTerm2 与 tmux 前缀，只显示第几个窗格\n补齐 AGY 工作区目录与联动翻译窗格目录继承"}
