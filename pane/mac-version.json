@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612281417", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281417.dmg", "notes": "修复 AGY 多项目窗口同时运行时翻译串台问题：严格按工作区路径隔离会话，并修复助手重启重连空路径盲扫"}
+{"version": "1.0", "build": "202612281425", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281425.dmg", "notes": "全 AI 通用五重防串台锁：按窗格格式、工作区路径、原窗格屏幕文字指纹验身、镜像发话回执与全局排他锁，同目录同时开多个 Claude / Codex / AGY 绝不串台"}
