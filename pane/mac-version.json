@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612281654", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281654.dmg", "notes": "翻译支持多引擎切换：新增 Google 翻译（免 Key 免费接口或 Cloud v2）与 DeepL，支持配置网络代理与反代地址，原有 OpenAI 兼容大模型继续保留"}
+{"version": "1.0", "build": "202612281726", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281726.dmg", "notes": "各翻译引擎配置独立保存（大模型 / Google 翻译 / DeepL 切换互不覆盖），Google 免费直连默认隐藏地址与 Key，高级选项按需展开"}
