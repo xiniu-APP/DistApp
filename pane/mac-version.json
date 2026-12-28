@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612281437", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281437.dmg", "notes": "移除终端屏幕确认弹窗猜测逻辑，翻译窗格只专注翻译暂存空间里的双方 AI 对话"}
+{"version": "1.0", "build": "202612281445", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281445.dmg", "notes": "修复长回复翻译完成后顶部状态栏卡在“正在翻译 N-1/N 段”的问题"}
