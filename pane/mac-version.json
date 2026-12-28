@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612281445", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281445.dmg", "notes": "修复长回复翻译完成后顶部状态栏卡在“正在翻译 N-1/N 段”的问题"}
+{"version": "1.0", "build": "202612281509", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281509.dmg", "notes": "修复翻译模型把祈使句提问当成指令去回答而不是翻译的问题（改用【源文】+【约束要求】隔离模板，temperature 设为 0）"}
