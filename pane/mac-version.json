@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612281509", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281509.dmg", "notes": "修复翻译模型把祈使句提问当成指令去回答而不是翻译的问题（改用【源文】+【约束要求】隔离模板，temperature 设为 0）"}
+{"version": "1.0", "build": "202612281654", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281654.dmg", "notes": "翻译支持多引擎切换：新增 Google 翻译（免 Key 免费接口或 Cloud v2）与 DeepL，支持配置网络代理与反代地址，原有 OpenAI 兼容大模型继续保留"}
