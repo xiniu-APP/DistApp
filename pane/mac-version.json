@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612281726", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612281726.dmg", "notes": "各翻译引擎配置独立保存（大模型 / Google 翻译 / DeepL 切换互不覆盖），Google 免费直连默认隐藏地址与 Key，高级选项按需展开"}
+{"version": "1.0", "build": "202612291914", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612291914.dmg", "notes": "配合本次手机端终端输入框修复同步发布，助手的发送协议不变。"}
