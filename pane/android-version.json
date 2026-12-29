@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612281729", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612281729.apk", "notes": "各翻译引擎配置独立保存（大模型 / Google 翻译 / DeepL 切换互不覆盖），Google 免费直连默认隐藏地址与 Key，高级选项按需展开"}
+{"version": "1.0", "build": "202612291915", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612291915.apk", "notes": "终端点发送后立即清空输入框，可以接着打下一句。\n没收到确认时，先查看终端，再按需恢复或复制原文，避免重复发送。"}
