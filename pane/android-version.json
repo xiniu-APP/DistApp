@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612291915", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612291915.apk", "notes": "终端点发送后立即清空输入框，可以接着打下一句。\n没收到确认时，先查看终端，再按需恢复或复制原文，避免重复发送。"}
+{"version": "1.0", "build": "202612301025", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202612301025.apk", "notes": "终端点「长截图」或从「复制」菜单进入，点两行选范围，能保存、复制和分享。\n全屏程序可向上截取，结束后尝试恢复阅读位置。按文字生成，不含内嵌图片。"}
