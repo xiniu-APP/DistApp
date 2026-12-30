@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202612301830", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612301830.dmg", "notes": "配合手机端的终端输入框修复同步更新。"}
+{"version": "1.0", "build": "202612302006", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-mac-latest/PaneMac-202612302006.dmg", "notes": "终端按消息编号记录写入结果，断线后能核对，避免同一条消息重复输入。请同步更新手机。"}
