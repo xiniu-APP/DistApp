@@ -1,1 +1,1 @@
-{"version": "1.0", "build": "202701011723", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202701011723.apk", "notes": "桌面、窗口操作与通话优先走 UDP 直连，局域网优先。\n画面暂停时自动补发确认，减少丢包引起的卡顿。\niPhone 终端输入栏独立布局，减少打字和发送时的左右晃动。\n协议 12，请把手机和电脑助手一起升级。"}
+{"version": "1.0", "build": "202701011749", "url": "https://github.com/xiniu-APP/DistApp/releases/download/pane-android-latest/Pane-202701011749.apk", "notes": "探索和终端图片预览共用文件通道，优先直连，断路自动从 WireGuard 补传。\n视频先取 64 KiB 起播，拖动进度按需读取；上传和删除换路不重复执行。\n保留桌面操作和通话直连、丢帧快速恢复与 iPhone 终端输入布局改进。\n协议 13，请把手机和电脑助手一起升级。"}
